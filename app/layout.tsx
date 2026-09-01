@@ -26,15 +26,14 @@ const socialImage = new URL(
   `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/og.png`,
   siteUrl,
 ).toString();
-const title = "HADAL 09 — The Ocean Is Not Silent";
-const description =
-  "A scroll-driven 3D descent through pressure, darkness, and the living frequencies below sunlight.";
+const title = "BLOCK09 — Own the Concrete";
+const description = "A bold, interactive 3D streetwear experience built for the city after dark.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
-  applicationName: "HADAL 09",
+  applicationName: "BLOCK09",
   openGraph: {
     title,
     description,
@@ -44,7 +43,7 @@ export const metadata: Metadata = {
         url: socialImage,
         width: 1536,
         height: 1024,
-        alt: "A luminous deep-sea organism beside the words The Ocean Is Not Silent",
+        alt: "BLOCK09 urban fashion and the Volt Runner sneaker",
       },
     ],
   },
